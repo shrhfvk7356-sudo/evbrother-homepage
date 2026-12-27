@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shrhfvk7356-sudo.github.io/evbrother-homepage/sitemap.xml
